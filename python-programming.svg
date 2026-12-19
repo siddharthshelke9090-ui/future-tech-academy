@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Python Programming illustration">
+  <rect width="800" height="450" fill="#fef3c7"/>
+  <!-- Terminal Card -->
+  <rect x="130" y="65" width="540" height="320" rx="20" fill="#0f172a"/>
+  <rect x="130" y="65" width="540" height="44" rx="20" fill="#1e293b"/>
+  <circle cx="166" cy="87" r="7" fill="#f59e0b"/>
+  <circle cx="192" cy="87" r="7" fill="#2dd4bf"/>
+  <circle cx="218" cy="87" r="7" fill="#64748b"/>
+  <!-- Python Emblem -->
+  <path d="M340 164c0-32 26-52 64-52h46v48h-60c-14 0-20 7-20 18v32h-30v-46Z" fill="#14b8a6"/>
+  <path d="M460 286c0 32-26 52-64 52h-46v-48h60c14 0 20-7 20-18v-32h30v46Z" fill="#f59e0b"/>
+  <circle cx="426" cy="134" r="6" fill="#0f172a"/>
+  <circle cx="374" cy="316" r="6" fill="#0f172a"/>
+  <!-- Syntax Accent Lines -->
+  <rect x="174" y="155" width="110" height="12" rx="6" fill="#2dd4bf"/>
+  <rect x="174" y="185" width="84" height="12" rx="6" fill="#94a3b8"/>
+  <rect x="174" y="215" width="124" height="12" rx="6" fill="#fbbf24"/>
+  <rect x="520" y="235" width="106" height="12" rx="6" fill="#2dd4bf"/>
+  <rect x="520" y="265" width="82" height="12" rx="6" fill="#94a3b8"/>
+  <rect x="520" y="295" width="116" height="12" rx="6" fill="#fbbf24"/>
+</svg>

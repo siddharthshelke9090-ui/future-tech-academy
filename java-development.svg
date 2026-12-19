@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Java Development illustration">
+  <rect width="800" height="450" fill="#f1f5f9"/>
+  <!-- Class/Object Blocks -->
+  <rect x="115" y="88" width="220" height="274" rx="16" fill="#0f172a"/>
+  <rect x="142" y="118" width="166" height="42" rx="8" fill="#0f766e"/>
+  <rect x="160" y="133" width="110" height="12" rx="6" fill="#ffffff"/>
+  <rect x="142" y="180" width="166" height="10" rx="5" fill="#94a3b8"/>
+  <rect x="142" y="204" width="142" height="10" rx="5" fill="#2dd4bf"/>
+  <rect x="142" y="228" width="154" height="10" rx="5" fill="#94a3b8"/>
+  <rect x="142" y="264" width="166" height="68" rx="8" fill="#1e293b" stroke="#f59e0b" stroke-width="3"/>
+  <rect x="162" y="292" width="118" height="12" rx="6" fill="#fbbf24"/>
+  <!-- Coffee Cup Graphic -->
+  <path d="M485 96c36 28-24 44 10 72m44-80c-34 30 24 46-8 72" fill="none" stroke="#f59e0b" stroke-width="9" stroke-linecap="round"/>
+  <path d="M415 190h190v96c0 30-24 54-54 54h-82c-30 0-54-24-54-54v-96Z" fill="#ffffff" stroke="#0f172a" stroke-width="10"/>
+  <path d="M605 214h30c38 0 38 66 0 66h-30" fill="none" stroke="#0f172a" stroke-width="12"/>
+  <rect x="395" y="352" width="230" height="16" rx="8" fill="#0f766e"/>
+</svg>
